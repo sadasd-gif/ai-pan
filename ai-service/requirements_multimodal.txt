@@ -1,0 +1,16 @@
+# 多模态处理增强依赖
+
+# OCR - PaddleOCR (更强的中文OCR)
+paddleocr==2.7.3
+paddlepaddle==2.6.1  # CPU版本
+# paddlepaddle-gpu==2.6.1  # GPU版本(如果有CUDA)
+
+# 图像处理增强
+opencv-python==4.10.0.84
+opencv-python-headless==4.10.0.84
+
+# Base64编码(已有但确保)
+base64  # Python内置
+
+# 日志
+loguru==0.7.2
